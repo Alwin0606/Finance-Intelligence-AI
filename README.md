@@ -1,4 +1,4 @@
-# 💹 FINANCE INTELLIGENCE AI
+ # 💹 FINANCE INTELLIGENCE AI
 
 ### AI-Powered Financial Analytics, Forecasting & Intelligent Risk Detection
 
